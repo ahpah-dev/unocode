@@ -1,0 +1,33 @@
+{
+  "name": "unocode",
+  "version": "1.0.0",
+  "description": "UnoCode — Agentic coding CLI powered by UnoRouter with native reasoning control",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "unocode": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai",
+    "coding-agent",
+    "cli",
+    "unorouter",
+    "opencode",
+    "reasoning",
+    "llm"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3"
+  }
+}
